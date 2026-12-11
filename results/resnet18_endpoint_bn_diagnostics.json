@@ -1,0 +1,320 @@
+{
+  "oracle_resnet18_r1_mean_acc": 0.92124,
+  "scales": {
+    "theta-200M": {
+      "n_seeds": 10,
+      "bn_reset_acc_mean": 0.8199799999999999,
+      "bn_reset_acc_std": 0.009577612785379585,
+      "raw_unclamped_acc_mean": 0.19008,
+      "raw_unclamped_acc_std": 0.05628439294235027,
+      "raw_clamped_acc_mean": 0.19008,
+      "raw_clamped_acc_std": 0.05628439294235027,
+      "pre_clamp_nan_rate": 0.0,
+      "neg_running_var_channels_mean": 0.0,
+      "neg_running_var_channels_max": 0,
+      "min_running_var_worst": 0.0052490234375,
+      "per_seed": [
+        {
+          "seed_idx": 0,
+          "bn_reset_acc": 0.8103,
+          "raw_unclamped_acc": 0.2859,
+          "raw_clamped_acc": 0.2859,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.01953125
+        },
+        {
+          "seed_idx": 1,
+          "bn_reset_acc": 0.82,
+          "raw_unclamped_acc": 0.1608,
+          "raw_clamped_acc": 0.1608,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.02734375
+        },
+        {
+          "seed_idx": 2,
+          "bn_reset_acc": 0.832,
+          "raw_unclamped_acc": 0.1546,
+          "raw_clamped_acc": 0.1546,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.014404296875
+        },
+        {
+          "seed_idx": 3,
+          "bn_reset_acc": 0.8156,
+          "raw_unclamped_acc": 0.2606,
+          "raw_clamped_acc": 0.2606,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.016357421875
+        },
+        {
+          "seed_idx": 4,
+          "bn_reset_acc": 0.8333,
+          "raw_unclamped_acc": 0.1366,
+          "raw_clamped_acc": 0.1366,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.0230712890625
+        },
+        {
+          "seed_idx": 5,
+          "bn_reset_acc": 0.8224,
+          "raw_unclamped_acc": 0.1141,
+          "raw_clamped_acc": 0.1141,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.0052490234375
+        },
+        {
+          "seed_idx": 6,
+          "bn_reset_acc": 0.8208,
+          "raw_unclamped_acc": 0.1733,
+          "raw_clamped_acc": 0.1733,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.022705078125
+        },
+        {
+          "seed_idx": 7,
+          "bn_reset_acc": 0.8124,
+          "raw_unclamped_acc": 0.2299,
+          "raw_clamped_acc": 0.2299,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.01806640625
+        },
+        {
+          "seed_idx": 8,
+          "bn_reset_acc": 0.8042,
+          "raw_unclamped_acc": 0.2219,
+          "raw_clamped_acc": 0.2219,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.024169921875
+        },
+        {
+          "seed_idx": 9,
+          "bn_reset_acc": 0.8288,
+          "raw_unclamped_acc": 0.1631,
+          "raw_clamped_acc": 0.1631,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.01373291015625
+        }
+      ]
+    },
+    "theta-1B": {
+      "n_seeds": 10,
+      "bn_reset_acc_mean": 0.84497,
+      "bn_reset_acc_std": 0.0046449614278986865,
+      "raw_unclamped_acc_mean": 0.10005000000000001,
+      "raw_unclamped_acc_std": 0.0001581138830084191,
+      "raw_clamped_acc_mean": 0.10005000000000001,
+      "raw_clamped_acc_std": 0.0001581138830084191,
+      "pre_clamp_nan_rate": 0.0,
+      "neg_running_var_channels_mean": 0.0,
+      "neg_running_var_channels_max": 0,
+      "min_running_var_worst": 0.019287109375,
+      "per_seed": [
+        {
+          "seed_idx": 0,
+          "bn_reset_acc": 0.8398,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.038330078125
+        },
+        {
+          "seed_idx": 1,
+          "bn_reset_acc": 0.853,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.040771484375
+        },
+        {
+          "seed_idx": 2,
+          "bn_reset_acc": 0.8433,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.039794921875
+        },
+        {
+          "seed_idx": 3,
+          "bn_reset_acc": 0.8411,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.039794921875
+        },
+        {
+          "seed_idx": 4,
+          "bn_reset_acc": 0.8408,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.03662109375
+        },
+        {
+          "seed_idx": 5,
+          "bn_reset_acc": 0.8451,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.045654296875
+        },
+        {
+          "seed_idx": 6,
+          "bn_reset_acc": 0.8531,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.043212890625
+        },
+        {
+          "seed_idx": 7,
+          "bn_reset_acc": 0.8451,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.019287109375
+        },
+        {
+          "seed_idx": 8,
+          "bn_reset_acc": 0.8447,
+          "raw_unclamped_acc": 0.1005,
+          "raw_clamped_acc": 0.1005,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.046630859375
+        },
+        {
+          "seed_idx": 9,
+          "bn_reset_acc": 0.8437,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.04736328125
+        }
+      ]
+    },
+    "theta-3B": {
+      "n_seeds": 10,
+      "bn_reset_acc_mean": 0.87259,
+      "bn_reset_acc_std": 0.003891714846239941,
+      "raw_unclamped_acc_mean": 0.10090999999999999,
+      "raw_unclamped_acc_std": 0.0014601750275604313,
+      "raw_clamped_acc_mean": 0.10090999999999999,
+      "raw_clamped_acc_std": 0.0014601750275604313,
+      "pre_clamp_nan_rate": 0.3,
+      "neg_running_var_channels_mean": 0.5,
+      "neg_running_var_channels_max": 3,
+      "min_running_var_worst": -0.01556396484375,
+      "per_seed": [
+        {
+          "seed_idx": 0,
+          "bn_reset_acc": 0.8765,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": true,
+          "neg_running_var_channels": 3,
+          "min_running_var": -0.01556396484375
+        },
+        {
+          "seed_idx": 1,
+          "bn_reset_acc": 0.88,
+          "raw_unclamped_acc": 0.1023,
+          "raw_clamped_acc": 0.1023,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.0267333984375
+        },
+        {
+          "seed_idx": 2,
+          "bn_reset_acc": 0.8689,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.025634765625
+        },
+        {
+          "seed_idx": 3,
+          "bn_reset_acc": 0.8689,
+          "raw_unclamped_acc": 0.1042,
+          "raw_clamped_acc": 0.1042,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.01190185546875
+        },
+        {
+          "seed_idx": 4,
+          "bn_reset_acc": 0.8743,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": true,
+          "neg_running_var_channels": 1,
+          "min_running_var": -0.007354736328125
+        },
+        {
+          "seed_idx": 5,
+          "bn_reset_acc": 0.8706,
+          "raw_unclamped_acc": 0.1003,
+          "raw_clamped_acc": 0.1003,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.0233154296875
+        },
+        {
+          "seed_idx": 6,
+          "bn_reset_acc": 0.8763,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.032470703125
+        },
+        {
+          "seed_idx": 7,
+          "bn_reset_acc": 0.8704,
+          "raw_unclamped_acc": 0.1021,
+          "raw_clamped_acc": 0.1021,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.01434326171875
+        },
+        {
+          "seed_idx": 8,
+          "bn_reset_acc": 0.8701,
+          "raw_unclamped_acc": 0.1002,
+          "raw_clamped_acc": 0.1002,
+          "pre_clamp_nan": false,
+          "neg_running_var_channels": 0,
+          "min_running_var": 0.032470703125
+        },
+        {
+          "seed_idx": 9,
+          "bn_reset_acc": 0.8699,
+          "raw_unclamped_acc": 0.1,
+          "raw_clamped_acc": 0.1,
+          "pre_clamp_nan": true,
+          "neg_running_var_channels": 1,
+          "min_running_var": -0.01348876953125
+        }
+      ]
+    }
+  }
+}

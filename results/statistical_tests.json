@@ -1,0 +1,652 @@
+{
+  "confirmatory_holm_bonferroni_family": [
+    {
+      "arch": "resnet18",
+      "regime": "R1",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": 0.0007409455431264001,
+      "ctrl_mean": 0.053619812769392004,
+      "n": 10,
+      "mean_diff": -0.0528788672262656,
+      "median_diff": -0.052235688057992,
+      "std_diff": 0.018510480852564386,
+      "boot_ci95": [
+        -0.06303550882742404,
+        -0.04136196344842432
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.011109404708793931,
+        "node_jackknife_ci95": [
+          -0.07801008485409676,
+          -0.027747649598434444
+        ],
+        "dyadic_cluster_boot_ci95": [
+          -0.07146754766834117,
+          -0.03021140399388567
+        ],
+        "m_even_mean_diff": -0.04919372844754041,
+        "m_odd_mean_diff": -0.056564006004990806,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H2_RN18_R1_unaligned",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R1",
+      "metric": "r_acc_05",
+      "arm_treat": "REBASIN+THETA-SLERP(theta-3B)",
+      "arm_ctrl": "REBASIN+DEC-W-LERP(theta-3B)",
+      "treat_mean": 0.11774293363784809,
+      "ctrl_mean": 0.8466997944834181,
+      "n": 10,
+      "mean_diff": -0.7289568608455702,
+      "median_diff": -0.7160224057590485,
+      "std_diff": 0.033157085417833694,
+      "boot_ci95": [
+        -0.7489223266272969,
+        -0.7103780059156533
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.0202077050790161,
+        "node_jackknife_ci95": [
+          -0.774669862344002,
+          -0.6832438593471384
+        ],
+        "dyadic_cluster_boot_ci95": [
+          -0.768846947389861,
+          -0.698433895075308
+        ],
+        "m_even_mean_diff": -0.7216859720366496,
+        "m_odd_mean_diff": -0.7362277496544907,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H2_RN18_R1_rebasin",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": 0.036964279856311705,
+      "ctrl_mean": 0.6972582960640689,
+      "n": 10,
+      "mean_diff": -0.6602940162077571,
+      "median_diff": -0.6758710868028516,
+      "std_diff": 0.12527225404442405,
+      "boot_ci95": [
+        -0.7277714283506697,
+        -0.5826611156180836
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "test_id": "H2_RN18_R2",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R1",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": -0.0009087002783072992,
+      "ctrl_mean": 0.0736029594836608,
+      "n": 10,
+      "mean_diff": -0.07451165976196811,
+      "median_diff": -0.093939305575732,
+      "std_diff": 0.03746502662668774,
+      "boot_ci95": [
+        -0.09600865521177239,
+        -0.05226257075845553
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.01970969088845946,
+        "node_jackknife_ci95": [
+          -0.1190980749731329,
+          -0.029925244550803316
+        ],
+        "dyadic_cluster_boot_ci95": [
+          -0.10632647377858313,
+          -0.031492135167802256
+        ],
+        "m_even_mean_diff": -0.059380803256058615,
+        "m_odd_mean_diff": -0.08964251626787759,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H2_ViT_R1",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": 0.147669531977004,
+      "ctrl_mean": 1.0078283062336395,
+      "n": 10,
+      "mean_diff": -0.8601587742566353,
+      "median_diff": -0.855278746579633,
+      "std_diff": 0.06265346752797772,
+      "boot_ci95": [
+        -0.897146796491107,
+        -0.8234877175510131
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "test_id": "H2_ViT_R2",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R1",
+      "metric": "r_acc_05",
+      "arm_treat": "REBASIN+THETA-SLERP(theta-3B)",
+      "arm_ctrl": "W-LERP",
+      "treat_mean": 0.11774293363784809,
+      "ctrl_mean": 0.12901180748634572,
+      "n": 10,
+      "mean_diff": -0.011268873848497596,
+      "median_diff": -0.010703734649025992,
+      "std_diff": 0.034113903485530915,
+      "boot_ci95": [
+        -0.031120253318578796,
+        0.008631698956396781
+      ],
+      "wilcoxon_stat": 18.0,
+      "wilcoxon_p_two_sided": 0.375,
+      "n_positive": 3,
+      "n_negative": 7,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.016984164045447666,
+        "node_jackknife_ci95": [
+          -0.049689719433055356,
+          0.02715197173606016
+        ],
+        "dyadic_cluster_boot_ci95": [
+          -0.04551594118718911,
+          0.019882498772544086
+        ],
+        "m_even_mean_diff": 0.004486631511386607,
+        "m_odd_mean_diff": -0.0270243792083818,
+        "m_even_odd_sign_consistent": false
+      },
+      "test_id": "H1_RN18_R1_rebasin_vs_wlerp",
+      "holm_bonferroni_p": 0.375,
+      "significant_fwer_05": false
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R1",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "W-LERP",
+      "treat_mean": -0.0009087002783072992,
+      "ctrl_mean": 0.0475026055677943,
+      "n": 10,
+      "mean_diff": -0.04841130584610161,
+      "median_diff": -0.039403903603608,
+      "std_diff": 0.04576176394006811,
+      "boot_ci95": [
+        -0.07583524340515539,
+        -0.022685285376123226
+      ],
+      "wilcoxon_stat": 4.0,
+      "wilcoxon_p_two_sided": 0.013671875,
+      "n_positive": 2,
+      "n_negative": 8,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.026677196201342273,
+        "node_jackknife_ci95": [
+          -0.10875931197334145,
+          0.011936700281138232
+        ],
+        "dyadic_cluster_boot_ci95": [
+          -0.10020526277401001,
+          -0.0021178790474237178
+        ],
+        "m_even_mean_diff": -0.040818115349855404,
+        "m_odd_mean_diff": -0.05600449634234781,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H1_ViT_R1_vs_wlerp",
+      "holm_bonferroni_p": 0.068359375,
+      "significant_fwer_05": false
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "W-LERP",
+      "treat_mean": 0.036964279856311705,
+      "ctrl_mean": 0.7439708985949254,
+      "n": 10,
+      "mean_diff": -0.7070066187386136,
+      "median_diff": -0.711904030444598,
+      "std_diff": 0.09195003693033241,
+      "boot_ci95": [
+        -0.7580970720507312,
+        -0.6513057954556664
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "test_id": "H1_RN18_R2_vs_wlerp",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "W-LERP",
+      "treat_mean": 0.147669531977004,
+      "ctrl_mean": 0.9868659135217565,
+      "n": 10,
+      "mean_diff": -0.8391963815447523,
+      "median_diff": -0.8274108616696201,
+      "std_diff": 0.06094137578174499,
+      "boot_ci95": [
+        -0.8755237045467232,
+        -0.8042034234325793
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "test_id": "H1_ViT_R2_vs_wlerp",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "THETA-LERP(theta-3B)",
+      "treat_mean": 0.036964279856311705,
+      "ctrl_mean": 0.048864468995823605,
+      "n": 10,
+      "mean_diff": -0.0119001891395119,
+      "median_diff": -0.005715028159279998,
+      "std_diff": 0.021914840386949574,
+      "boot_ci95": [
+        -0.025565026930318147,
+        -0.00038768410020545674
+      ],
+      "wilcoxon_stat": 13.0,
+      "wilcoxon_p_two_sided": 0.16015625,
+      "n_positive": 3,
+      "n_negative": 7,
+      "test_id": "H3_RN18_R2_slerp_vs_lerp",
+      "holm_bonferroni_p": 0.3203125,
+      "significant_fwer_05": false
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "THETA-LERP(theta-3B)",
+      "treat_mean": 0.147669531977004,
+      "ctrl_mean": 0.1940555466705304,
+      "n": 10,
+      "mean_diff": -0.0463860146935264,
+      "median_diff": -0.036640730602819,
+      "std_diff": 0.07761698536854232,
+      "boot_ci95": [
+        -0.09720528444628564,
+        -0.006894246316718867
+      ],
+      "wilcoxon_stat": 9.0,
+      "wilcoxon_p_two_sided": 0.064453125,
+      "n_positive": 3,
+      "n_negative": 7,
+      "test_id": "H3_ViT_R2_slerp_vs_lerp",
+      "holm_bonferroni_p": 0.193359375,
+      "significant_fwer_05": false
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-PREC-SHELL(theta-3B)",
+      "arm_ctrl": "THETA-PREC-EUCLID(theta-3B)",
+      "treat_mean": 0.27876677531486804,
+      "ctrl_mean": 0.2152555644562772,
+      "n": 10,
+      "mean_diff": 0.06351121085859082,
+      "median_diff": 0.065124601754302,
+      "std_diff": 0.0635904349157985,
+      "boot_ci95": [
+        0.02501027610999526,
+        0.09865462744407671
+      ],
+      "wilcoxon_stat": 5.0,
+      "wilcoxon_p_two_sided": 0.01953125,
+      "n_positive": 9,
+      "n_negative": 1,
+      "test_id": "H3_RN18_R2_precshell_vs_euclid",
+      "holm_bonferroni_p": 0.078125,
+      "significant_fwer_05": false
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R2",
+      "metric": "r_acc_05",
+      "arm_treat": "THETA-PREC-SHELL(theta-3B)",
+      "arm_ctrl": "THETA-PREC-EUCLID(theta-3B)",
+      "treat_mean": 0.16924449312852924,
+      "ctrl_mean": 0.2221938916729373,
+      "n": 10,
+      "mean_diff": -0.05294939854440811,
+      "median_diff": -0.03836670943578199,
+      "std_diff": 0.06591869759020093,
+      "boot_ci95": [
+        -0.09677506429763715,
+        -0.02153426230034735
+      ],
+      "wilcoxon_stat": 1.0,
+      "wilcoxon_p_two_sided": 0.00390625,
+      "n_positive": 1,
+      "n_negative": 9,
+      "test_id": "H3_ViT_R2_precshell_vs_euclid",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R1",
+      "metric": "endpoint_mean_acc",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "THETA-SLERP(theta-200M)",
+      "treat_mean": 0.87259,
+      "ctrl_mean": 0.8199799999999999,
+      "n": 10,
+      "mean_diff": 0.052609999999999914,
+      "median_diff": 0.05267500000000003,
+      "std_diff": 0.006536597823876941,
+      "boot_ci95": [
+        0.04895499999999998,
+        0.05661512500000004
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 10,
+      "n_negative": 0,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.003819271445577137,
+        "node_jackknife_ci95": [
+          0.04397020836448747,
+          0.061249791635512356
+        ],
+        "dyadic_cluster_boot_ci95": [
+          0.04612499999999947,
+          0.05954285714285718
+        ],
+        "m_even_mean_diff": 0.052610000000000004,
+        "m_odd_mean_diff": 0.052609999999999824,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H4_RN18_R1_endpoint_acc_3B_vs_200M",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R1",
+      "metric": "endpoint_mean_acc",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "THETA-SLERP(theta-200M)",
+      "treat_mean": 0.7537399999999996,
+      "ctrl_mean": 0.3429899999999999,
+      "n": 10,
+      "mean_diff": 0.4107499999999997,
+      "median_diff": 0.410124999999999,
+      "std_diff": 0.03392190377257117,
+      "boot_ci95": [
+        0.3905594999999995,
+        0.43079624999999994
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 10,
+      "n_negative": 0,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.019438966986442638,
+        "node_jackknife_ci95": [
+          0.3667760047588496,
+          0.45472399524114987
+        ],
+        "dyadic_cluster_boot_ci95": [
+          0.373806186868686,
+          0.44566008928571466
+        ],
+        "m_even_mean_diff": 0.41074999999999984,
+        "m_odd_mean_diff": 0.4107499999999996,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H4_ViT_R1_endpoint_acc_3B_vs_200M",
+      "holm_bonferroni_p": 0.029296875,
+      "significant_fwer_05": true
+    }
+  ],
+  "secondary_diagnostic_comparisons": [
+    {
+      "arch": "resnet18",
+      "regime": "R1",
+      "metric": "b_loss_mid05_intrinsic",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": 2.8336325883483884,
+      "ctrl_mean": 1.9770930528259274,
+      "n": 10,
+      "mean_diff": 0.8565395355224611,
+      "median_diff": 0.817348837852478,
+      "std_diff": 0.1992238922894934,
+      "boot_ci95": [
+        0.7477320015430452,
+        0.977708987593651
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 10,
+      "n_negative": 0,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.10641585683685872,
+        "node_jackknife_ci95": [
+          0.6158101600679633,
+          1.0972689109769589
+        ],
+        "dyadic_cluster_boot_ci95": [
+          0.699394643306732,
+          1.0678832133611043
+        ],
+        "m_even_mean_diff": 0.8388217449188234,
+        "m_odd_mean_diff": 0.874257326126099,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H2_Bloss_RN18_R1_unaligned"
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R1",
+      "metric": "b_loss_mid05_intrinsic",
+      "arm_treat": "REBASIN+THETA-SLERP(theta-3B)",
+      "arm_ctrl": "REBASIN+DEC-W-LERP(theta-3B)",
+      "treat_mean": 2.3358353171920774,
+      "ctrl_mean": 0.3938104305839535,
+      "n": 10,
+      "mean_diff": 1.9420248866081242,
+      "median_diff": 1.8960844278335571,
+      "std_diff": 0.19368544019324463,
+      "boot_ci95": [
+        1.8372630716860294,
+        2.0642998768389225
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 10,
+      "n_negative": 0,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.11679436348757738,
+        "node_jackknife_ci95": [
+          1.6778176996841565,
+          2.206232073532092
+        ],
+        "dyadic_cluster_boot_ci95": [
+          1.7818701267242425,
+          2.184188710028926
+        ],
+        "m_even_mean_diff": 1.961206305027008,
+        "m_odd_mean_diff": 1.92284346818924,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H2_Bloss_RN18_R1_rebasin"
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R2",
+      "metric": "b_loss_mid05_intrinsic",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": 2.3372038667678825,
+      "ctrl_mean": 0.653754443454742,
+      "n": 10,
+      "mean_diff": 1.683449423313141,
+      "median_diff": 1.7573447823524475,
+      "std_diff": 0.4192431938654511,
+      "boot_ci95": [
+        1.43662620395422,
+        1.9262946912646293
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 10,
+      "n_negative": 0,
+      "test_id": "H2_Bloss_RN18_R2"
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R1",
+      "metric": "b_loss_mid05_intrinsic",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": 1.3884381559753411,
+      "ctrl_mean": 1.3119672802352902,
+      "n": 10,
+      "mean_diff": 0.07647087574005129,
+      "median_diff": 0.07889449596404996,
+      "std_diff": 0.04008223343921473,
+      "boot_ci95": [
+        0.05097751438617729,
+        0.0978674411773682
+      ],
+      "wilcoxon_stat": 1.0,
+      "wilcoxon_p_two_sided": 0.00390625,
+      "n_positive": 9,
+      "n_negative": 1,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.0185855636872526,
+        "node_jackknife_ci95": [
+          0.034427412745987006,
+          0.11851433873411557
+        ],
+        "dyadic_cluster_boot_ci95": [
+          0.03072878292628713,
+          0.10973262786865272
+        ],
+        "m_even_mean_diff": 0.07254543304443355,
+        "m_odd_mean_diff": 0.08039631843566904,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "H2_Bloss_ViT_R1"
+    },
+    {
+      "arch": "vit_small",
+      "regime": "R2",
+      "metric": "b_loss_mid05_intrinsic",
+      "arm_treat": "THETA-SLERP(theta-3B)",
+      "arm_ctrl": "DEC-W-LERP(theta-3B)",
+      "treat_mean": 1.2384273285293577,
+      "ctrl_mean": -0.049633920726775506,
+      "n": 10,
+      "mean_diff": 1.2880612492561334,
+      "median_diff": 1.3058767020702358,
+      "std_diff": 0.05736136525464474,
+      "boot_ci95": [
+        1.2548142991960043,
+        1.322087037563323
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 10,
+      "n_negative": 0,
+      "test_id": "H2_Bloss_ViT_R2"
+    },
+    {
+      "arch": "resnet18",
+      "regime": "R1",
+      "metric": "acc_05",
+      "arm_treat": "REBASIN+THETA-SLERP(theta-3B)",
+      "arm_ctrl": "REBASIN+W-LERP",
+      "treat_mean": 0.19102999866008702,
+      "ctrl_mean": 0.81511,
+      "n": 10,
+      "mean_diff": -0.624080001339913,
+      "median_diff": -0.6219500047445301,
+      "std_diff": 0.023828221973222066,
+      "boot_ci95": [
+        -0.6383602539030322,
+        -0.6102797486913207
+      ],
+      "wilcoxon_stat": 0.0,
+      "wilcoxon_p_two_sided": 0.001953125,
+      "n_positive": 0,
+      "n_negative": 10,
+      "dyadic_r1_checks": {
+        "node_jackknife_se": 0.013370013293928684,
+        "node_jackknife_ci95": [
+          -0.6543250705028669,
+          -0.5938349321769592
+        ],
+        "dyadic_cluster_boot_ci95": [
+          -0.649900003957749,
+          -0.5997809971001156
+        ],
+        "m_even_mean_diff": -0.6167599982976918,
+        "m_odd_mean_diff": -0.6314000043821342,
+        "m_even_odd_sign_consistent": true
+      },
+      "test_id": "REBASIN_vs_THETA_RN18_R1_acc05"
+    }
+  ]
+}

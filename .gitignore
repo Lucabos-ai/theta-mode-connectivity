@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+.env
+
+# Large binary caches, datasets, checkpoints, W&B local cache
+data/
+cache/
+checkpoints/
+wandb/
+results/*_progress.jsonl
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# OS
+.DS_Store

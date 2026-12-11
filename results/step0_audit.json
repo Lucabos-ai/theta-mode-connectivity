@@ -1,0 +1,371 @@
+{
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "eval_timing_sec": {
+    "resnet18_cifar10_test_10k": 0.9069183339597657,
+    "vit_small_cifar10_test_10k": 3.4838267500163056
+  },
+  "oracle_endpoints": {
+    "resnet18_model_00": {
+      "acc": 0.9237,
+      "loss": 0.2960363555908203
+    },
+    "resnet18_model_01": {
+      "acc": 0.9228,
+      "loss": 0.2983596382141113
+    },
+    "vit_small_model_00": {
+      "acc": 0.8512,
+      "loss": 0.605227426147461,
+      "loss_ls01": 0.9536583312988282
+    },
+    "vit_small_model_01": {
+      "acc": 0.8516,
+      "loss": 0.6021140808105468
+    },
+    "pair01_w_lerp_05": {
+      "resnet18_raw_acc": 0.1348,
+      "resnet18_bn_reset_acc": 0.1843,
+      "vit_small_raw_acc": 0.1189
+    }
+  },
+  "backbones": {
+    "theta-200M": {
+      "repo_id": "weightspacelabs/theta-200M",
+      "num_parameters": 216198784,
+      "default_param_dtype": "torch.float32",
+      "load_sec": 79.54829945799429,
+      "sampler_audit": {
+        "has_sampler": true,
+        "fc_mean_weight_l2": 3.9562830924987793,
+        "fc_mean_bias_l2": 0.5509821176528931,
+        "fc_std_weight_l2": 1.6143393516540527,
+        "fc_std_bias_l2": 5.279894828796387,
+        "mu_stats": {
+          "min": -4.879454612731934,
+          "mean": -0.004364466294646263,
+          "std": 0.7866086959838867,
+          "max": 5.550753593444824,
+          "token_l2_mean": 8.77813720703125
+        },
+        "fc_std_output_stats": {
+          "min": -7.658522605895996,
+          "p05": -1.647310495376587,
+          "median": -0.304747611284256,
+          "mean": -0.5401603579521179,
+          "p95": -0.04165489971637726,
+          "max": 0.5415990352630615,
+          "std": 0.565994918346405
+        }
+      },
+      "architectures": {
+        "resnet18": {
+          "num_windows": 22,
+          "window_shape": [
+            2048,
+            128
+          ],
+          "latent_dtype": "torch.float32",
+          "valid_tokens": 44601,
+          "padded_tokens": 455,
+          "mean_token_cosine_ab": 0.060932084918022156,
+          "encode_sec": 1.1943011659896001,
+          "decode_sec": 1.4713675830280408,
+          "symmetry": {
+            "lerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            },
+            "token_slerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            }
+          },
+          "rel_weight_rmse": 0.5365653928869656,
+          "oracle_acc": 0.9237,
+          "oracle_loss": 0.2960363555908203,
+          "reconstructed_raw_acc": 0.1003,
+          "reconstructed_raw_loss": 5.73037998046875,
+          "reconstructed_bn_reset_acc": 0.8092,
+          "reconstructed_bn_reset_loss": 0.9381088439941406,
+          "min_running_var_endpoint": 0.020401008427143097,
+          "neg_running_var_count_endpoint": 0,
+          "min_running_var_mid05": 0.03175877407193184,
+          "neg_running_var_count_mid05": 0
+        },
+        "vit_small": {
+          "num_windows": 50,
+          "window_shape": [
+            2048,
+            128
+          ],
+          "latent_dtype": "torch.float32",
+          "valid_tokens": 102163,
+          "padded_tokens": 237,
+          "mean_token_cosine_ab": 0.018115151673555374,
+          "encode_sec": 3.4034177500288934,
+          "decode_sec": 4.056605416000821,
+          "symmetry": {
+            "lerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            },
+            "token_slerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            }
+          },
+          "rel_weight_rmse": 0.4734620816271488,
+          "oracle_acc": 0.8512,
+          "oracle_loss": 0.605227426147461,
+          "reconstructed_raw_acc": 0.3964,
+          "reconstructed_raw_loss": 1.9817905334472656,
+          "reconstructed_bn_reset_acc": null,
+          "reconstructed_bn_reset_loss": null,
+          "min_running_var_endpoint": null,
+          "neg_running_var_count_endpoint": 0,
+          "min_running_var_mid05": null,
+          "neg_running_var_count_mid05": 0
+        }
+      }
+    },
+    "theta-1B": {
+      "repo_id": "weightspacelabs/theta-1B",
+      "num_parameters": 942475904,
+      "default_param_dtype": "torch.float32",
+      "load_sec": 109.46699008299038,
+      "sampler_audit": {
+        "has_sampler": true,
+        "fc_mean_weight_l2": 5.917619705200195,
+        "fc_mean_bias_l2": 0.5610109567642212,
+        "fc_std_weight_l2": 2.0384325981140137,
+        "fc_std_bias_l2": 4.0674729347229,
+        "mu_stats": {
+          "min": -5.180590629577637,
+          "mean": -0.01145193912088871,
+          "std": 0.8876972198486328,
+          "max": 5.128155708312988,
+          "token_l2_mean": 9.968727111816406
+        },
+        "fc_std_output_stats": {
+          "min": -6.191131114959717,
+          "p05": -2.621365785598755,
+          "median": -0.9160150289535522,
+          "mean": -1.0975966453552246,
+          "p95": -0.1864364892244339,
+          "max": 0.9026403427124023,
+          "std": 0.8305737972259521
+        }
+      },
+      "architectures": {
+        "resnet18": {
+          "num_windows": 22,
+          "window_shape": [
+            2048,
+            128
+          ],
+          "latent_dtype": "torch.float32",
+          "valid_tokens": 44601,
+          "padded_tokens": 455,
+          "mean_token_cosine_ab": 0.03695518895983696,
+          "encode_sec": 4.783516374998726,
+          "decode_sec": 5.817241750017274,
+          "symmetry": {
+            "lerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            },
+            "token_slerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            }
+          },
+          "rel_weight_rmse": 0.4417395516202267,
+          "oracle_acc": 0.9237,
+          "oracle_loss": 0.2960363555908203,
+          "reconstructed_raw_acc": 0.1981,
+          "reconstructed_raw_loss": 2.617398553466797,
+          "reconstructed_bn_reset_acc": 0.8661,
+          "reconstructed_bn_reset_loss": 0.4146558334350586,
+          "min_running_var_endpoint": 0.03995966538786888,
+          "neg_running_var_count_endpoint": 0,
+          "min_running_var_mid05": 0.046625085175037384,
+          "neg_running_var_count_mid05": 0
+        },
+        "vit_small": {
+          "num_windows": 50,
+          "window_shape": [
+            2048,
+            128
+          ],
+          "latent_dtype": "torch.float32",
+          "valid_tokens": 102163,
+          "padded_tokens": 237,
+          "mean_token_cosine_ab": 0.01654009334743023,
+          "encode_sec": 14.348985625023488,
+          "decode_sec": 17.605006250028964,
+          "symmetry": {
+            "lerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            },
+            "token_slerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            }
+          },
+          "rel_weight_rmse": 0.39332568421741826,
+          "oracle_acc": 0.8512,
+          "oracle_loss": 0.605227426147461,
+          "reconstructed_raw_acc": 0.6391,
+          "reconstructed_raw_loss": 1.2696913024902343,
+          "reconstructed_bn_reset_acc": null,
+          "reconstructed_bn_reset_loss": null,
+          "min_running_var_endpoint": null,
+          "neg_running_var_count_endpoint": 0,
+          "min_running_var_mid05": null,
+          "neg_running_var_count_mid05": 0
+        }
+      }
+    },
+    "theta-3B": {
+      "repo_id": "weightspacelabs/theta-3B",
+      "num_parameters": 3267324544,
+      "default_param_dtype": "torch.float32",
+      "load_sec": 385.54147520900005,
+      "sampler_audit": {
+        "has_sampler": true,
+        "fc_mean_weight_l2": 4.144261837005615,
+        "fc_mean_bias_l2": 0.5891289114952087,
+        "fc_std_weight_l2": 1.2627480030059814,
+        "fc_std_bias_l2": 1.7353674173355103,
+        "mu_stats": {
+          "min": -8.639579772949219,
+          "mean": 0.00267172884196043,
+          "std": 0.8236597180366516,
+          "max": 8.234314918518066,
+          "token_l2_mean": 9.122804641723633
+        },
+        "fc_std_output_stats": {
+          "min": -5.311319828033447,
+          "p05": -2.053649663925171,
+          "median": -0.5487170815467834,
+          "mean": -0.6109276413917542,
+          "p95": 0.2617400884628296,
+          "max": 0.6963828206062317,
+          "std": 0.8107086420059204
+        }
+      },
+      "architectures": {
+        "resnet18": {
+          "num_windows": 22,
+          "window_shape": [
+            2048,
+            128
+          ],
+          "latent_dtype": "torch.float32",
+          "valid_tokens": 44601,
+          "padded_tokens": 455,
+          "mean_token_cosine_ab": 0.028437359258532524,
+          "encode_sec": 15.775921124964952,
+          "decode_sec": 19.334524957987014,
+          "symmetry": {
+            "lerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            },
+            "token_slerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            }
+          },
+          "rel_weight_rmse": 0.449292413427819,
+          "oracle_acc": 0.9237,
+          "oracle_loss": 0.2960363555908203,
+          "reconstructed_raw_acc": 0.1,
+          "reconstructed_raw_loss": NaN,
+          "reconstructed_bn_reset_acc": 0.8637,
+          "reconstructed_bn_reset_loss": 0.42923173751831056,
+          "min_running_var_endpoint": -0.01717916689813137,
+          "neg_running_var_count_endpoint": 3,
+          "min_running_var_mid05": 0.04299674183130264,
+          "neg_running_var_count_mid05": 0
+        },
+        "vit_small": {
+          "num_windows": 50,
+          "window_shape": [
+            2048,
+            128
+          ],
+          "latent_dtype": "torch.float32",
+          "valid_tokens": 102163,
+          "padded_tokens": 237,
+          "mean_token_cosine_ab": 0.020380549132823944,
+          "encode_sec": 67.72186612500809,
+          "decode_sec": 78.89887166698463,
+          "symmetry": {
+            "lerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            },
+            "token_slerp": {
+              "alpha_0_max_abs_diff": 0.0,
+              "alpha_0_worst_key": "",
+              "alpha_1_max_abs_diff": 0.0,
+              "alpha_1_worst_key": ""
+            }
+          },
+          "rel_weight_rmse": 0.314152607948355,
+          "oracle_acc": 0.8512,
+          "oracle_loss": 0.605227426147461,
+          "reconstructed_raw_acc": 0.729,
+          "reconstructed_raw_loss": 1.1178148406982422,
+          "reconstructed_bn_reset_acc": null,
+          "reconstructed_bn_reset_loss": null,
+          "min_running_var_endpoint": null,
+          "neg_running_var_count_endpoint": 0,
+          "min_running_var_mid05": null,
+          "neg_running_var_count_mid05": 0
+        }
+      },
+      "bf16_mps_benchmark": {
+        "resnet18": {
+          "encode_sec": 11.99288025003625,
+          "decode_sec": 14.247060499968939,
+          "reconstructed_raw_acc": 0.1,
+          "reconstructed_raw_loss": NaN,
+          "reconstructed_bn_reset_acc": 0.8765
+        },
+        "vit_small": {
+          "encode_sec": 26.914039541967213,
+          "decode_sec": 26.119020665995777,
+          "reconstructed_raw_acc": 0.7266,
+          "reconstructed_raw_loss": 1.1184856994628907,
+          "reconstructed_bn_reset_acc": null
+        }
+      }
+    }
+  }
+}

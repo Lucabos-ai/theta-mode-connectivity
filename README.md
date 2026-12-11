@@ -9,7 +9,7 @@ This repository contains a **pre-registered, contamination-free empirical study*
 
 * **Pre-Registered Protocol:** [`docs/experiment_protocol.md`](docs/experiment_protocol.md)
 * **Machine-Readable Confirmatory Tests:** [`results/statistical_tests.json`](results/statistical_tests.json) & [`results/cell_summary_table.csv`](results/cell_summary_table.csv)
-* **Public Weights & Biases Workspace:** [`theta-latent-mode-connectivity`](https://wandb.ai/holdenzerega-lucabos-ai/theta-latent-mode-connectivity) ([780-Trajectory Grid Run `ik60rgzs`](https://wandb.ai/holdenzerega-lucabos-ai/theta-latent-mode-connectivity/runs/ik60rgzs) | [Statistical Tables & Figures Run `agp7ep8v`](https://wandb.ai/holdenzerega-lucabos-ai/theta-latent-mode-connectivity/runs/agp7ep8v))
+* **Public Weights & Biases Workspace:** [`theta-latent-mode-connectivity`](https://wandb.ai/holdenzerega-lucabos-ai/theta-latent-mode-connectivity) ([780-Trajectory Grid Run `ldbn278y`](https://wandb.ai/holdenzerega-lucabos-ai/theta-latent-mode-connectivity/runs/ldbn278y) | [Statistical Tables & Figures Run `7ajpd7az`](https://wandb.ai/holdenzerega-lucabos-ai/theta-latent-mode-connectivity/runs/7ajpd7az))
 
 ---
 

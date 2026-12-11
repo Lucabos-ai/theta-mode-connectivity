@@ -9,15 +9,24 @@ import json
 import netrc
 import os
 import sys
+import tempfile
 import urllib.request
 from pathlib import Path
 
-# Force per-process public W&B cloud endpoint BEFORE importing/initializing wandb
+# Force per-process public W&B cloud endpoint & neutral temp staging dirs BEFORE importing wandb
+# so artifact manifests (`wandb_manifest.json`) never embed local `/Users/<user>/...` home paths.
 PUBLIC_API_URL = "https://api.wandb.ai"
 PUBLIC_APP_URL = "https://wandb.ai"
+_STAGE_ROOT = Path(tempfile.gettempdir()) / "wandb_public_stage"
+for _sub in ("data", "artifacts", "cache", "runs"):
+    (_STAGE_ROOT / _sub).mkdir(parents=True, exist_ok=True)
 os.environ["WANDB_BASE_URL"] = PUBLIC_API_URL
 os.environ["WANDB_APP_URL"] = PUBLIC_APP_URL
 os.environ["WANDB_MODE"] = "online"
+os.environ["WANDB_DATA_DIR"] = str(_STAGE_ROOT / "data")
+os.environ["WANDB_ARTIFACT_DIR"] = str(_STAGE_ROOT / "artifacts")
+os.environ["WANDB_CACHE_DIR"] = str(_STAGE_ROOT / "cache")
+os.environ["WANDB_DIR"] = str(_STAGE_ROOT / "runs")
 
 import pandas as pd
 import wandb
@@ -27,6 +36,23 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 RESULTS_DIR = REPO_ROOT / "results"
 FIG_DIR = RESULTS_DIR / "figures"
 WANDB_PROJECT = "theta-latent-mode-connectivity"
+
+
+def make_sanitized_wandb_settings(program_rel: str) -> wandb.Settings:
+    """Disable local hostname, executable path, and system metadata capture."""
+    return wandb.Settings(
+        host="apple-m5-max",
+        program=program_rel,
+        program_relpath=program_rel,
+        program_abspath=program_rel,
+        x_executable="python",
+        x_disable_meta=True,
+        x_disable_machine_info=True,
+        x_disable_stats=True,
+        disable_code=True,
+        console="off",
+        ignore_globs=("wandb-metadata.json",),
+    )
 
 
 def check_anonymous_public_read(entity: str, project_name: str) -> dict | None:
@@ -186,6 +212,16 @@ def main() -> None:
     )
     entity, applied_access = ensure_public_project_access(api, entity, WANDB_PROJECT, desc)
 
+    # 1B. Purge any older runs in the public project that captured raw hostnames or local paths
+    existing_runs = list(api.runs(f"{entity}/{WANDB_PROJECT}"))
+    if existing_runs:
+        print(f"[Public W&B] Purging {len(existing_runs)} pre-sanitization run(s) from {entity}/{WANDB_PROJECT}...")
+        for old_run in existing_runs:
+            old_id = old_run.id
+            old_name = old_run.name
+            old_run.delete(delete_artifacts=True)
+            print(f"  - Deleted run {old_id} ({old_name})")
+
     # 2. Replay all 780 trajectory metrics + full Parquet tables into grid_eval run
     grid_run = wandb.init(
         project=WANDB_PROJECT,
@@ -193,7 +229,8 @@ def main() -> None:
         name="step2-tiered-grid-780-trajectories",
         group="confirmatory-v2",
         job_type="grid_eval",
-        dir=str(REPO_ROOT),
+        dir=str(_STAGE_ROOT / "runs"),
+        settings=make_sanitized_wandb_settings("scripts/step2_run_grid.py"),
         config={
             "backbone_dtype": "bfloat16",
             "math_eval_dtype": "float32",
@@ -284,7 +321,8 @@ def main() -> None:
         name="step3-statistical-analysis-and-figures",
         group="confirmatory-v2",
         job_type="analysis",
-        dir=str(REPO_ROOT),
+        dir=str(_STAGE_ROOT / "runs"),
+        settings=make_sanitized_wandb_settings("scripts/step3_analyze_and_plot.py"),
     )
     analysis_run.log(
         {

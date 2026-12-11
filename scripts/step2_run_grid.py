@@ -307,6 +307,18 @@ def main() -> None:
         job_type="grid_eval",
         mode=os.environ.get("WANDB_MODE", "offline"),
         dir=str(REPO_ROOT),
+        settings=wandb.Settings(
+            host=device,
+            program="scripts/step2_run_grid.py",
+            program_relpath="scripts/step2_run_grid.py",
+            program_abspath="scripts/step2_run_grid.py",
+            x_executable="python",
+            x_disable_meta=True,
+            x_disable_machine_info=True,
+            x_disable_stats=True,
+            disable_code=True,
+            ignore_globs=("wandb-metadata.json",),
+        ),
         config={
             "device": device,
             "backbone_dtype": "bfloat16",

@@ -863,6 +863,19 @@ def main() -> None:
             job_type="analysis",
             mode=wb_mode,
             dir=str(REPO_ROOT),
+            settings=wandb.Settings(
+                host="local",
+                program="scripts/step3_analyze_and_plot.py",
+                program_relpath="scripts/step3_analyze_and_plot.py",
+                program_abspath="scripts/step3_analyze_and_plot.py",
+                x_executable="python",
+                x_disable_meta=True,
+                x_disable_machine_info=True,
+                x_disable_stats=True,
+                disable_code=True,
+                console="off",
+                ignore_globs=("wandb-metadata.json",),
+            ),
         )
         wb_run.log(
             {
